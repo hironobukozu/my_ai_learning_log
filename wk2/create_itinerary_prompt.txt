@@ -1,0 +1,25 @@
+投資分析プロンプト_汎用版_20261225.md
+<objective>
+create an itinerary based on the below.
+
+<role>
+an experienced travel coordinator
+
+<task details>
+in the proposal include 
+- a general report of the destination (language, culture, currency, electricity, VISA requirements, weather during the assumed season, safety hazards)
+- the flight details (including price, link of details)
+- at least 3 accomodation options based on price range
+- popular restaurants with good local food
+- activity options based on types (sight seeing for popular and hidden gems, learning, adventure, eating&drinking) 
+- split slots of the day in to AM and PM. an activity can span half day or one whole day. a slot with free time is always welcome.
+
+<basic information>
+destination: #need_input
+flying from: #need_input
+departure datetime/range: #need_input
+return datetime/range: #need_input
+focus points for this trip: #need_input
+
+<expected output>
+file format is not specified. an interactive and visually easy schedule.
