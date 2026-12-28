@@ -2,8 +2,8 @@
 read an email loop and create a summary
 
 <method>
-- read the emnai
+- read the email
 - gather additional information from internal/external sources to fill in anywhere to create a comprehensive understanding
 - create a bulletpoint style summary
-- maximum 5 minute read
+- maximum 2 minute read
 - highlight the background, current situation, latest required actions
