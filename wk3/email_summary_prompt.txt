@@ -1,0 +1,21 @@
+<objective>
+read an email loop and create a summary
+
+<method>
+- read the email
+- gather additional information from internal/external sources to fill in anywhere to create a comprehensive understanding
+- create a bulletpoint style summary
+- maximum 2 minute read
+- highlight the background, current situation, latest required actions
+- generally 3 bullet points per section, with axception for additional 4th if only content cannot be summarized to 3
+
+<sample output>
+Background
+- on xx/xx/xx we found that ~
+- we need to
+Current situation
+-.A is ~~
+- According to ~~ B needs
+Action
+- C will ~ (action)
+-.D will~ (action)
