@@ -1,0 +1,12 @@
+- with an example given during the prompt a controlled output can be expected 
+- the interesting part, for example an email summry was that reading and looking at the summary that claude created, it gave me a chance to reflect on my usual summary notes.
+
+comparison of output on mt fuji intorduction
+- 1 without any role, another as a doctorate in geology, 1 as a landscape instagrammer
+- the one without any role gave back generic points on what to be careful when climbing
+- the one as the scientific expert gave back geological information on how it was formed
+- the instrgrammer gives tips on/off mt fuji on how to take photos in addition to the basic climbing information
+- the tone when talking about climbing is different
+  - no role just shares the information
+  - the instagrammer emphasizes its danger
+  - the professor gives generic information too, but adds that the site was added to the unesco world herritage wight as an artistic marvel
